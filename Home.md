@@ -1,4 +1,4 @@
-![screenshot](https://cloud.githubusercontent.com/assets/18072680/24416291/f09ad4d4-13ec-11e7-9fd2-35b556cd6738.png)
+![screeenshot](https://cloud.githubusercontent.com/assets/18072680/24416507/b0b2d82a-13ed-11e7-8cc9-f9cc1cc6d1c2.png)
 Update Server helps to keep your servers up to date.
 
 Start by pressing an 'Update your servers' button or a 'Projects' link at the top.
